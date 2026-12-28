@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "category": "Company Policies",
+        "title": "Work From Home Policy",
+        "content": "Employees may work remotely according to their department's approved hybrid or remote work arrangement. Employees must remain available during agreed working hours and attend scheduled meetings."
+    },
+    {
+        "id": 2,
+        "category": "Human Resources",
+        "title": "Annual Leave Policy",
+        "content": "Employees should submit annual leave requests through the HR system in advance. Leave approval depends on available balance, team requirements, and manager approval."
+    },
+    {
+        "id": 3,
+        "category": "Information Security",
+        "title": "Password Security",
+        "content": "Employees must use strong, unique passwords for company accounts. Passwords must not be shared with colleagues or stored in unsecured locations. Suspected account compromise must be reported to the IT security team."
+    },
+    {
+        "id": 4,
+        "category": "IT Support",
+        "title": "IT Support Requests",
+        "content": "Employees experiencing hardware, software, or account access problems should create an IT support ticket. They should include a clear description of the issue and relevant error messages."
+    },
+    {
+        "id": 5,
+        "category": "Finance",
+        "title": "Expense Reimbursement",
+        "content": "Employees can request reimbursement for eligible business expenses by submitting receipts and the required expense details through the finance system. Reimbursements are subject to company approval policies."
+    },
+    {
+        "id": 6,
+        "category": "Human Resources",
+        "title": "Employee Onboarding",
+        "content": "New employees must complete their onboarding documentation, attend orientation, receive their company credentials, and complete mandatory policy and security training."
+    },
+    {
+        "id": 7,
+        "category": "Information Security",
+        "title": "Data Protection",
+        "content": "Employees must handle confidential company and customer information responsibly. Access should be limited to authorized business purposes, and sensitive information must not be shared with unauthorized individuals."
+    },
+    {
+        "id": 8,
+        "category": "Company Policies",
+        "title": "Meeting Guidelines",
+        "content": "Employees should attend scheduled meetings on time, review relevant materials in advance, participate constructively, and document important decisions and action items."
+    }
+]

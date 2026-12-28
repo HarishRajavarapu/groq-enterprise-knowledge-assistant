@@ -1,0 +1,35 @@
+
+[
+    {
+        "employee_id": "EMP001",
+        "name": "Aarav Sharma",
+        "department": "Engineering",
+        "role": "Software Engineer",
+        "location": "Hyderabad",
+        "status": "Active"
+    },
+    {
+        "employee_id": "EMP002",
+        "name": "Priya Reddy",
+        "department": "Human Resources",
+        "role": "HR Manager",
+        "location": "Bengaluru",
+        "status": "Active"
+    },
+    {
+        "employee_id": "EMP003",
+        "name": "Rahul Verma",
+        "department": "Finance",
+        "role": "Financial Analyst",
+        "location": "Hyderabad",
+        "status": "Active"
+    },
+    {
+        "employee_id": "EMP004",
+        "name": "Sneha Patel",
+        "department": "IT Support",
+        "role": "IT Support Specialist",
+        "location": "Chennai",
+        "status": "Active"
+    }
+]

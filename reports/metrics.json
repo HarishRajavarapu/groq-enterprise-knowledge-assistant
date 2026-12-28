@@ -1,0 +1,33 @@
+{
+    "total_requests": 2,
+    "total_input_tokens": 1037,
+    "total_output_tokens": 145,
+    "total_tokens": 1182,
+    "total_tool_calls": 1,
+    "total_errors": 0,
+    "total_estimated_cost_usd": 0.00022849000000000003,
+    "request_history": [
+        {
+            "timestamp": "2026-12-28T12:30:14.666953+00:00",
+            "input_tokens": 329,
+            "output_tokens": 40,
+            "total_tokens": 369,
+            "latency_seconds": 0.7624,
+            "tool_calls": 1,
+            "cached_tokens": 0,
+            "estimated_cost_usd": 7.033e-05,
+            "error": false
+        },
+        {
+            "timestamp": "2026-12-28T12:30:15.167607+00:00",
+            "input_tokens": 708,
+            "output_tokens": 105,
+            "total_tokens": 813,
+            "latency_seconds": 0.4971,
+            "tool_calls": 0,
+            "cached_tokens": 256,
+            "estimated_cost_usd": 0.00015816,
+            "error": false
+        }
+    ]
+}
